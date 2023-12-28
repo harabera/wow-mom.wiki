@@ -1,4 +1,11 @@
 ## Welcome to the Wow Mom, "What gives?" Wiki!
+-------------
+* Nature Depravity. Large scale studies documenting health outcomes with "nearness to nature"  
+ - Colorado Solutions: RTD special bus routes to hiking/recreating destinations. / Low challenging nature experiences for less mobile, more tentative, younger families (i.e. geocaching, handicap accessible trails, badge awards, experiential i.e. gardening/replanting opportunities.) More access and marketing of vertical gardens making these reasonably low maintenance with soil sensors (translating how much water is needed) and plants providing "electronic monitoring" so people understand how to take care of them). Urban green space and urban growing experiences i.e. modification of bylaws and providing empty land to be in a temporary "public use" mode where it can be used for a set piece of time (with liability protection for owner and owner's rights being preserved). Rethink of width of suburban roads in subdivision...currently code seems to be too wide in many subdivision. Elimination of HOA bylaws disallowing gardens. Dearth of low maintenance products for arid gardens. Bio corridors. Noise and light pollution technical solutions. Podcast "Protecting Hope". 
+
+--------------
+
+-------------
 
 This is a space for a clueless suburban mom to get up to speed on what's happening in the land of the technologically literate. A few things about me:
 
